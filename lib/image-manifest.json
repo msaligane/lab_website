@@ -1,28 +1,137 @@
 {
-  "/images/fundings/fundings.png": {
-    "width": 1993,
-    "height": 135,
-    "originalBytes": 48929,
+  "/images/fundings/aws-logo.png": {
+    "width": 1254,
+    "height": 750,
+    "originalBytes": 22885,
     "variants": [
       {
-        "src": "/optimized/fundings/fundings.png-192.webp",
+        "src": "/optimized/fundings/aws-logo.png-192.webp",
         "width": 192,
-        "bytes": 1752
+        "bytes": 7902
       },
       {
-        "src": "/optimized/fundings/fundings.png-480.webp",
+        "src": "/optimized/fundings/aws-logo.png-480.webp",
         "width": 480,
-        "bytes": 7008
+        "bytes": 18648
       },
       {
-        "src": "/optimized/fundings/fundings.png-960.webp",
+        "src": "/optimized/fundings/aws-logo.png-960.webp",
         "width": 960,
-        "bytes": 14640
+        "bytes": 41838
       },
       {
-        "src": "/optimized/fundings/fundings.png-1993.webp",
-        "width": 1993,
-        "bytes": 36224
+        "src": "/optimized/fundings/aws-logo.png-1254.webp",
+        "width": 1254,
+        "bytes": 13952
+      }
+    ]
+  },
+  "/images/fundings/chips-alliance-logo.png": {
+    "width": 168,
+    "height": 57,
+    "originalBytes": 6852,
+    "variants": [
+      {
+        "src": "/optimized/fundings/chips-alliance-logo.png-168.webp",
+        "width": 168,
+        "bytes": 4912
+      }
+    ]
+  },
+  "/images/fundings/darpa-logo.png": {
+    "width": 378,
+    "height": 208,
+    "originalBytes": 23365,
+    "variants": [
+      {
+        "src": "/optimized/fundings/darpa-logo.png-192.webp",
+        "width": 192,
+        "bytes": 8878
+      },
+      {
+        "src": "/optimized/fundings/darpa-logo.png-378.webp",
+        "width": 378,
+        "bytes": 14028
+      }
+    ]
+  },
+  "/images/fundings/google-logo.png": {
+    "width": 110,
+    "height": 113,
+    "originalBytes": 7032,
+    "variants": [
+      {
+        "src": "/optimized/fundings/google-logo.png-110.webp",
+        "width": 110,
+        "bytes": 4662
+      }
+    ]
+  },
+  "/images/fundings/nist-logo.png": {
+    "width": 93,
+    "height": 24,
+    "originalBytes": 1324,
+    "variants": [
+      {
+        "src": "/optimized/fundings/nist-logo.png-93.webp",
+        "width": 93,
+        "bytes": 524
+      }
+    ]
+  },
+  "/images/fundings/nsf-logo.png": {
+    "width": 320,
+    "height": 320,
+    "originalBytes": 107749,
+    "variants": [
+      {
+        "src": "/optimized/fundings/nsf-logo.png-192.webp",
+        "width": 192,
+        "bytes": 38548
+      },
+      {
+        "src": "/optimized/fundings/nsf-logo.png-320.webp",
+        "width": 320,
+        "bytes": 59664
+      }
+    ]
+  },
+  "/images/fundings/onr-logo.png": {
+    "width": 169,
+    "height": 77,
+    "originalBytes": 28945,
+    "variants": [
+      {
+        "src": "/optimized/fundings/onr-logo.png-169.webp",
+        "width": 169,
+        "bytes": 19806
+      }
+    ]
+  },
+  "/images/fundings/openroad-initiative.webp": {
+    "width": 1238,
+    "height": 353,
+    "originalBytes": 34776,
+    "variants": [
+      {
+        "src": "/optimized/fundings/openroad-initiative.webp-192.webp",
+        "width": 192,
+        "bytes": 8140
+      },
+      {
+        "src": "/optimized/fundings/openroad-initiative.webp-480.webp",
+        "width": 480,
+        "bytes": 27722
+      },
+      {
+        "src": "/optimized/fundings/openroad-initiative.webp-960.webp",
+        "width": 960,
+        "bytes": 82974
+      },
+      {
+        "src": "/optimized/fundings/openroad-initiative.webp-1238.webp",
+        "width": 1238,
+        "bytes": 88406
       }
     ]
   },
@@ -158,20 +267,20 @@
       }
     ]
   },
-  "/images/lab_logo.png": {
-    "width": 257,
-    "height": 75,
-    "originalBytes": 27156,
+  "/images/lab_crest.png": {
+    "width": 393,
+    "height": 481,
+    "originalBytes": 393813,
     "variants": [
       {
-        "src": "/optimized/lab_logo.png-192.webp",
+        "src": "/optimized/lab_crest.png-192.webp",
         "width": 192,
-        "bytes": 13376
+        "bytes": 48966
       },
       {
-        "src": "/optimized/lab_logo.png-257.webp",
-        "width": 257,
-        "bytes": 19446
+        "src": "/optimized/lab_crest.png-393.webp",
+        "width": 393,
+        "bytes": 141826
       }
     ]
   },
@@ -194,6 +303,33 @@
         "src": "/optimized/news/0925_webinar.png-560.webp",
         "width": 560,
         "bytes": 118240
+      }
+    ]
+  },
+  "/images/news/bcicts-2026-panel/ai-in-engineering-design.webp": {
+    "width": 1800,
+    "height": 1200,
+    "originalBytes": 109884,
+    "variants": [
+      {
+        "src": "/optimized/news/bcicts-2026-panel/ai-in-engineering-design.webp-192.webp",
+        "width": 192,
+        "bytes": 4764
+      },
+      {
+        "src": "/optimized/news/bcicts-2026-panel/ai-in-engineering-design.webp-480.webp",
+        "width": 480,
+        "bytes": 16372
+      },
+      {
+        "src": "/optimized/news/bcicts-2026-panel/ai-in-engineering-design.webp-960.webp",
+        "width": 960,
+        "bytes": 40502
+      },
+      {
+        "src": "/optimized/news/bcicts-2026-panel/ai-in-engineering-design.webp-1600.webp",
+        "width": 1600,
+        "bytes": 75086
       }
     ]
   },
@@ -628,28 +764,28 @@
   },
   "/images/research/ai4circuit/glayout.png": {
     "width": 2169,
-    "height": 1036,
-    "originalBytes": 629709,
+    "height": 660,
+    "originalBytes": 359353,
     "variants": [
       {
         "src": "/optimized/research/ai4circuit/glayout.png-192.webp",
         "width": 192,
-        "bytes": 10258
+        "bytes": 5108
       },
       {
         "src": "/optimized/research/ai4circuit/glayout.png-480.webp",
         "width": 480,
-        "bytes": 44604
+        "bytes": 20538
       },
       {
         "src": "/optimized/research/ai4circuit/glayout.png-960.webp",
         "width": 960,
-        "bytes": 132026
+        "bytes": 61262
       },
       {
         "src": "/optimized/research/ai4circuit/glayout.png-2169.webp",
         "width": 2169,
-        "bytes": 406336
+        "bytes": 204548
       }
     ]
   },
@@ -866,28 +1002,28 @@
   },
   "/images/research/quantum/background.png": {
     "width": 1411,
-    "height": 837,
-    "originalBytes": 236472,
+    "height": 550,
+    "originalBytes": 158534,
     "variants": [
       {
         "src": "/optimized/research/quantum/background.png-192.webp",
         "width": 192,
-        "bytes": 17302
+        "bytes": 9982
       },
       {
         "src": "/optimized/research/quantum/background.png-480.webp",
         "width": 480,
-        "bytes": 77770
+        "bytes": 35164
       },
       {
         "src": "/optimized/research/quantum/background.png-960.webp",
         "width": 960,
-        "bytes": 190204
+        "bytes": 76940
       },
       {
         "src": "/optimized/research/quantum/background.png-1411.webp",
         "width": 1411,
-        "bytes": 118030
+        "bytes": 88738
       }
     ]
   },
@@ -942,6 +1078,28 @@
         "src": "/optimized/research/tapeouts.png-1373.webp",
         "width": 1373,
         "bytes": 423930
+      }
+    ]
+  },
+  "/images/team/alex_photo.webp": {
+    "width": 600,
+    "height": 600,
+    "originalBytes": 20594,
+    "variants": [
+      {
+        "src": "/optimized/team/alex_photo.webp-192.webp",
+        "width": 192,
+        "bytes": 3422
+      },
+      {
+        "src": "/optimized/team/alex_photo.webp-480.webp",
+        "width": 480,
+        "bytes": 11650
+      },
+      {
+        "src": "/optimized/team/alex_photo.webp-600.webp",
+        "width": 600,
+        "bytes": 18714
       }
     ]
   },
@@ -1114,6 +1272,163 @@
       }
     ]
   },
+  "/images/team/lab/group-slides.webp": {
+    "width": 1600,
+    "height": 1067,
+    "originalBytes": 157756,
+    "variants": [
+      {
+        "src": "/optimized/team/lab/group-slides.webp-192.webp",
+        "width": 192,
+        "bytes": 5964
+      },
+      {
+        "src": "/optimized/team/lab/group-slides.webp-480.webp",
+        "width": 480,
+        "bytes": 22766
+      },
+      {
+        "src": "/optimized/team/lab/group-slides.webp-960.webp",
+        "width": 960,
+        "bytes": 59288
+      },
+      {
+        "src": "/optimized/team/lab/group-slides.webp-1600.webp",
+        "width": 1600,
+        "bytes": 135000
+      }
+    ]
+  },
+  "/images/team/lab/students-i.webp": {
+    "width": 1600,
+    "height": 1067,
+    "originalBytes": 129754,
+    "variants": [
+      {
+        "src": "/optimized/team/lab/students-i.webp-192.webp",
+        "width": 192,
+        "bytes": 6106
+      },
+      {
+        "src": "/optimized/team/lab/students-i.webp-480.webp",
+        "width": 480,
+        "bytes": 21518
+      },
+      {
+        "src": "/optimized/team/lab/students-i.webp-960.webp",
+        "width": 960,
+        "bytes": 53284
+      },
+      {
+        "src": "/optimized/team/lab/students-i.webp-1600.webp",
+        "width": 1600,
+        "bytes": 109248
+      }
+    ]
+  },
+  "/images/team/lab/testing-lab.webp": {
+    "width": 1600,
+    "height": 1067,
+    "originalBytes": 95156,
+    "variants": [
+      {
+        "src": "/optimized/team/lab/testing-lab.webp-192.webp",
+        "width": 192,
+        "bytes": 5086
+      },
+      {
+        "src": "/optimized/team/lab/testing-lab.webp-480.webp",
+        "width": 480,
+        "bytes": 16878
+      },
+      {
+        "src": "/optimized/team/lab/testing-lab.webp-960.webp",
+        "width": 960,
+        "bytes": 39992
+      },
+      {
+        "src": "/optimized/team/lab/testing-lab.webp-1600.webp",
+        "width": 1600,
+        "bytes": 82020
+      }
+    ]
+  },
+  "/images/team/lab/with-students-group.webp": {
+    "width": 1600,
+    "height": 1067,
+    "originalBytes": 189638,
+    "variants": [
+      {
+        "src": "/optimized/team/lab/with-students-group.webp-192.webp",
+        "width": 192,
+        "bytes": 6598
+      },
+      {
+        "src": "/optimized/team/lab/with-students-group.webp-480.webp",
+        "width": 480,
+        "bytes": 25062
+      },
+      {
+        "src": "/optimized/team/lab/with-students-group.webp-960.webp",
+        "width": 960,
+        "bytes": 70256
+      },
+      {
+        "src": "/optimized/team/lab/with-students-group.webp-1600.webp",
+        "width": 1600,
+        "bytes": 171576
+      }
+    ]
+  },
+  "/images/team/lab/with-students.webp": {
+    "width": 1600,
+    "height": 1067,
+    "originalBytes": 155648,
+    "variants": [
+      {
+        "src": "/optimized/team/lab/with-students.webp-192.webp",
+        "width": 192,
+        "bytes": 5562
+      },
+      {
+        "src": "/optimized/team/lab/with-students.webp-480.webp",
+        "width": 480,
+        "bytes": 21182
+      },
+      {
+        "src": "/optimized/team/lab/with-students.webp-960.webp",
+        "width": 960,
+        "bytes": 56510
+      },
+      {
+        "src": "/optimized/team/lab/with-students.webp-1600.webp",
+        "width": 1600,
+        "bytes": 136504
+      }
+    ]
+  },
+  "/images/team/martin_photo.jpg": {
+    "width": 800,
+    "height": 1194,
+    "originalBytes": 204695,
+    "variants": [
+      {
+        "src": "/optimized/team/martin_photo.jpg-192.webp",
+        "width": 192,
+        "bytes": 8936
+      },
+      {
+        "src": "/optimized/team/martin_photo.jpg-480.webp",
+        "width": 480,
+        "bytes": 33536
+      },
+      {
+        "src": "/optimized/team/martin_photo.jpg-800.webp",
+        "width": 800,
+        "bytes": 63392
+      }
+    ]
+  },
   "/images/team/mehdi_photo.webp": {
     "width": 265,
     "height": 265,
@@ -1253,138 +1568,6 @@
         "src": "/optimized/team/xinting_photo.png-1174.webp",
         "width": 1174,
         "bytes": 48038
-      }
-    ]
-  },
-  "/images/team/lab/group-slides.webp": {
-    "width": 1600,
-    "height": 1067,
-    "originalBytes": 157756,
-    "variants": [
-      {
-        "src": "/optimized/team/lab/group-slides-480.webp",
-        "width": 480,
-        "bytes": 25870
-      },
-      {
-        "src": "/optimized/team/lab/group-slides-960.webp",
-        "width": 960,
-        "bytes": 71926
-      },
-      {
-        "src": "/optimized/team/lab/group-slides-1600.webp",
-        "width": 1600,
-        "bytes": 157756
-      }
-    ]
-  },
-  "/images/team/lab/students-i.webp": {
-    "width": 1600,
-    "height": 1067,
-    "originalBytes": 129754,
-    "variants": [
-      {
-        "src": "/optimized/team/lab/students-i-480.webp",
-        "width": 480,
-        "bytes": 24562
-      },
-      {
-        "src": "/optimized/team/lab/students-i-960.webp",
-        "width": 960,
-        "bytes": 62670
-      },
-      {
-        "src": "/optimized/team/lab/students-i-1600.webp",
-        "width": 1600,
-        "bytes": 129754
-      }
-    ]
-  },
-  "/images/team/lab/testing-lab.webp": {
-    "width": 1600,
-    "height": 1067,
-    "originalBytes": 95156,
-    "variants": [
-      {
-        "src": "/optimized/team/lab/testing-lab-480.webp",
-        "width": 480,
-        "bytes": 19156
-      },
-      {
-        "src": "/optimized/team/lab/testing-lab-960.webp",
-        "width": 960,
-        "bytes": 47214
-      },
-      {
-        "src": "/optimized/team/lab/testing-lab-1600.webp",
-        "width": 1600,
-        "bytes": 95156
-      }
-    ]
-  },
-  "/images/team/lab/with-students-group.webp": {
-    "width": 1600,
-    "height": 1067,
-    "originalBytes": 189638,
-    "variants": [
-      {
-        "src": "/optimized/team/lab/with-students-group-480.webp",
-        "width": 480,
-        "bytes": 28174
-      },
-      {
-        "src": "/optimized/team/lab/with-students-group-960.webp",
-        "width": 960,
-        "bytes": 84668
-      },
-      {
-        "src": "/optimized/team/lab/with-students-group-1600.webp",
-        "width": 1600,
-        "bytes": 189638
-      }
-    ]
-  },
-  "/images/team/lab/with-students.webp": {
-    "width": 1600,
-    "height": 1067,
-    "originalBytes": 155648,
-    "variants": [
-      {
-        "src": "/optimized/team/lab/with-students-480.webp",
-        "width": 480,
-        "bytes": 24366
-      },
-      {
-        "src": "/optimized/team/lab/with-students-960.webp",
-        "width": 960,
-        "bytes": 69326
-      },
-      {
-        "src": "/optimized/team/lab/with-students-1600.webp",
-        "width": 1600,
-        "bytes": 155648
-      }
-    ]
-  },
-  "/images/team/alex_photo.webp": {
-    "width": 600,
-    "height": 600,
-    "originalBytes": 20594,
-    "variants": [
-      {
-        "src": "/optimized/team/alex_photo.webp-192.webp",
-        "width": 192,
-        "bytes": 3422
-      },
-      {
-        "src": "/optimized/team/alex_photo.webp-480.webp",
-        "width": 480,
-        "bytes": 11650
-      },
-      {
-        "src": "/optimized/team/alex_photo.webp-600.webp",
-        "width": 600,
-        "bytes": 18714
       }
     ]
   }

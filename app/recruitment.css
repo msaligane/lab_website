@@ -1,84 +1,75 @@
-.recruit-wrap {
-  max-width: 1216px;
-  margin: 0 auto;
-  padding: 24px 32px 36px;
-}
-
-.recruit-banner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 32px;
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--primary);
-  border-radius: 8px;
-  background: var(--card);
-  padding: 26px 30px;
-}
-
-.recruit-banner h2 {
-  font-size: 23px;
-  font-weight: 650;
-  margin: 0 0 7px;
-}
-
-.recruit-banner p:not(.recruit-kicker) {
-  font-size: 16px;
-  line-height: 1.65;
-  color: var(--muted-foreground);
-  max-width: 710px;
-}
-
 .recruit-cta {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 10px;
   background: var(--primary);
   color: var(--primary-foreground);
   border-radius: 6px;
-  padding: 12px 19px;
+  padding: 10px 18px;
   font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
   text-decoration: none;
+  transition: filter 150ms ease;
 }
 
 .recruit-cta:hover {
-  filter: brightness(.96);
+  filter: brightness(0.95);
 }
 
 .recruit-kicker {
   display: block;
-  font-size: 11px;
-  font-weight: 650;
-  letter-spacing: .13em;
+  font-family: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--primary-text);
   margin-bottom: 10px;
 }
 
 .join-wrap {
-  max-width: 1080px;
-  margin: auto;
-  padding: 52px 32px 48px;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
+}
+
+@media (min-width: 640px) {
+  .join-wrap {
+    padding-top: 3.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .join-wrap {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
 }
 
 .join-intro {
-  margin-bottom: 38px;
+  margin-bottom: 36px;
 }
 
 .join-intro h1 {
-  font-size: 46px;
-  font-weight: 700;
-  letter-spacing: -.035em;
-  line-height: 1.15;
-  margin: 0 0 15px;
+  font-family: var(--font-newsreader), Georgia, Cambria, "Times New Roman", serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0 0 14px;
 }
 
-.join-intro>p {
-  max-width: 670px;
-  font-size: 18px;
+@media (min-width: 640px) {
+  .join-intro h1 {
+    font-size: 3.15rem;
+  }
+}
+
+.join-intro > p {
+  max-width: 42rem;
+  font-size: 1.0625rem;
   line-height: 1.65;
   color: var(--muted-foreground);
 }
@@ -87,20 +78,22 @@
   display: flex;
   flex-wrap: wrap;
   gap: 12px 26px;
-  margin-top: 24px;
-  font-size: 13px;
-  font-weight: 550;
+  margin-top: 22px;
+  font-size: 14px;
+  font-weight: 600;
   color: var(--primary-text);
 }
 
 .join-jumps a {
   padding: 4px 0;
   display: inline-flex;
-  gap: 12px;
+  gap: 8px;
   align-items: center;
 }
 
-.join-jumps a:hover,.join-action:hover,.join-contact a:hover {
+.join-jumps a:hover,
+.join-action:hover,
+.join-contact a:hover {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -108,7 +101,7 @@
 .join-role {
   padding: 30px 0;
   border-top: 1px solid var(--border);
-  scroll-margin-top: 115px;
+  scroll-margin-top: 105px;
 }
 
 .join-featured {
@@ -116,30 +109,31 @@
 }
 
 .join-role-heading {
-  margin-bottom: 17px;
+  margin-bottom: 16px;
 }
 
 .join-role h2 {
-  font-size: 27px;
-  line-height: 1.25;
-  font-weight: 650;
-  letter-spacing: -.02em;
+  font-family: var(--font-newsreader), Georgia, Cambria, "Times New Roman", serif;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.015em;
   margin: 0;
 }
 
 .join-featured h2 {
-  font-size: 30px;
+  font-size: 2rem;
 }
 
 .join-columns {
   display: grid;
-  grid-template-columns: minmax(0,1.65fr) minmax(0,1fr);
-  gap: 56px;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 52px;
 }
 
 .join-copy p {
   font-size: 15px;
-  line-height: 1.8;
+  line-height: 1.75;
   margin: 0 0 12px;
 }
 
@@ -151,7 +145,7 @@
   font-size: 14px;
   line-height: 1.6;
   color: var(--primary-text);
-  margin-top: 10px;
+  margin-top: 8px;
 }
 
 .join-apply {
@@ -166,19 +160,20 @@
 }
 
 .join-apply ul {
-  padding-left: 17px;
+  padding-left: 18px;
   list-style: disc;
-  margin: 0 0 15px;
+  margin: 0 0 16px;
   color: var(--muted-foreground);
 }
 
-.join-apply li,.join-apply>p {
+.join-apply li,
+.join-apply > p {
   font-size: 14px;
   line-height: 1.65;
   margin: 5px 0;
 }
 
-.join-apply>p {
+.join-apply > p {
   color: var(--muted-foreground);
   margin-bottom: 14px;
 }
@@ -186,90 +181,61 @@
 .join-action {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
   color: var(--primary-text);
   font-size: 14px;
   font-weight: 600;
-  min-height: 32px;
+  min-height: 36px;
 }
 
 .join-other h2 {
-  font-size: 24px;
+  font-size: 1.5rem;
 }
 
 .join-contact {
   border-top: 1px solid var(--border);
-  padding-top: 23px;
+  padding-top: 22px;
   display: flex;
-  gap: 10px 22px;
+  align-items: center;
+  gap: 10px 18px;
   flex-wrap: wrap;
-  font-size: 13px;
+  font-size: 14px;
   color: var(--muted-foreground);
 }
 
 .join-contact a {
   color: var(--primary-text);
+  font-weight: 500;
   overflow-wrap: anywhere;
 }
 
-@media(max-width:700px) {
-  .recruit-wrap {
-    padding: 18px 20px 24px;
-  }
-  .recruit-banner {
-    align-items: flex-start;
-    flex-direction: column;
-    padding: 23px;
-    gap: 18px;
-  }
-  .recruit-banner h2 {
-    font-size: 22px;
-  }
-  .join-wrap {
-    padding: 32px 22px 40px;
-  }
+@media (max-width: 700px) {
   .join-intro {
-    margin-bottom: 28px;
+    margin-bottom: 26px;
   }
   .join-intro h1 {
-    font-size: 36px;
-  }
-  .join-intro>p {
-    font-size: 16px;
+    font-size: 2.125rem;
   }
   .join-jumps {
     gap: 4px 20px;
-    margin-top: 18px;
+    margin-top: 16px;
   }
   .join-jumps a {
     min-height: 38px;
   }
   .join-role {
-    padding: 25px 0;
-    scroll-margin-top: 100px;
+    padding: 24px 0;
+    scroll-margin-top: 96px;
   }
   .join-columns {
     grid-template-columns: 1fr;
-    gap: 21px;
+    gap: 20px;
   }
   .join-apply {
-    border-left: 0;
-    padding: 0 0 0 16px;
     border-left: 2px solid var(--border);
-  }
-  .join-featured h2 {
-    font-size: 28px;
-  }
-  .join-role h2 {
-    font-size: 25px;
-  }
-  .join-other h2 {
-    font-size: 23px;
+    padding: 0 0 0 16px;
   }
   .join-action {
     min-height: 44px;
-  }
-  .join-contact {
-    font-size: 13px;
   }
 }

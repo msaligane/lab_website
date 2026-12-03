@@ -2,27 +2,19 @@ import fs from "node:fs/promises"
 import path from "node:path"
 import { marked } from "marked"
 import YAML from "yaml"
-import { slugify } from "@/lib/utils"
+import { parseNewsTimestamp, slugify } from "@/lib/utils"
 
 export type HeroContent = {
-  titleHighlight: string
-  titleLineOne: string
-  titleLineTwo: string
-  description: string
-}
-
-export type AboutContent = {
   eyebrow: string
-  title: string
+  headline: string
   description: string
-  features: { icon: string; title: string; description: string }[]
 }
 
 export type ResearchContent = {
   eyebrow: string
   title: string
   description: string
-  projects: { title: string; description: string; href: string }[]
+  projects: { title: string; area?: string; description: string; href: string }[]
   areas: {
     icon: string
     title: string
@@ -175,7 +167,6 @@ export async function getPageContent() {
   const [
     header,
     hero,
-    about,
     research,
     team,
     publications,
@@ -185,7 +176,6 @@ export async function getPageContent() {
   ] = await Promise.all([
     readYaml<HeaderContent>("header"),
     readYaml<HeroContent>("hero"),
-    readYaml<AboutContent>("about"),
     readYaml<ResearchContent>("research"),
     readYaml<TeamContent>("team"),
     readYaml<PublicationsContent>("publications"),
@@ -197,7 +187,6 @@ export async function getPageContent() {
   return {
     header,
     hero,
-    about,
     research,
     team,
     publications,
@@ -242,7 +231,7 @@ export async function getResearchDetail(slug: string): Promise<ResearchDetail | 
   }
 }
 
-async function getNewsContent(): Promise<SectionContent<NewsContent>> {
+export async function getNewsContent(): Promise<SectionContent<NewsContent>> {
   const news = await readYaml<NewsContent>("news")
   const seen = new Set<string>()
 
@@ -257,8 +246,13 @@ async function getNewsContent(): Promise<SectionContent<NewsContent>> {
     if (typeof item.summary !== "string" || !item.summary.trim()) {
       throw new Error(`News entry "${item.slug}" needs a nonempty summary.`)
     }
-    if (item.body !== undefined &&
-        (typeof item.body !== "string" || !/^[a-z0-9]+(?:-[a-z0-9]+)*\.md$/.test(item.body))) {
+    if (typeof item.date !== "string" || !parseNewsTimestamp(item.date)) {
+      throw new Error(`News entry "${item.slug}" needs a parseable date (got "${item.date}").`)
+    }
+    if (
+      item.body !== undefined &&
+      (typeof item.body !== "string" || !/^[a-z0-9]+(?:-[a-z0-9]+)*\.md$/.test(item.body))
+    ) {
       throw new Error(`News entry "${item.slug}" has an invalid markdown filename.`)
     }
   }
@@ -279,8 +273,6 @@ export async function getNewsDetail(slug: string): Promise<NewsDetail | null> {
     return null
   }
 
-  // Short announcements use their existing summary. An explicitly mapped
-  // article must exist and contain text; never silently replace a lost story.
   const raw = item.body
     ? await fs.readFile(path.join(contentDir, "news", item.body), "utf8")
     : item.summary
