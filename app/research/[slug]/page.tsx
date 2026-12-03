@@ -1,9 +1,9 @@
 import type { Metadata } from "next"
-import { contentSocialImage, pageMetadata } from "@/lib/metadata"
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { ArrowLeft } from "lucide-react"
+import { contentSocialImage, pageMetadata } from "@/lib/metadata"
 import { Badge } from "@/components/ui/badge"
-import { Button } from "@/components/ui/button"
 import { Footer } from "@/components/footer"
 import { Header } from "@/components/header"
 import { Markdown } from "@/components/markdown"
@@ -49,50 +49,44 @@ export default async function ResearchDetailPage({ params }: ResearchDetailPageP
   const { area, html } = detail
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background flex flex-col">
       <Header content={content.header.data} />
-      <main id="main-content" tabIndex={-1}>
-        <section className="pt-32 pb-20">
-          <div className="mx-auto max-w-5xl px-6 lg:px-8">
-            <div className="flex flex-wrap items-center justify-between gap-4">
-              <div>
-                <p className="text-sm font-semibold uppercase tracking-wide text-primary-text">
-                  {area.catchPhrase ?? "Research Focus"}
-                </p>
-                <h1 className="mt-3 text-4xl font-bold tracking-tight text-foreground sm:text-5xl text-balance">
-                  {area.title}
-                </h1>
-              </div>
-              <Button variant="outline" asChild>
-                <Link href="/research">Return to research</Link>
-              </Button>
-            </div>
+      <main id="main-content" tabIndex={-1} className="flex-1">
+        <article className="mx-auto max-w-4xl px-6 pt-8 pb-16 sm:pt-12 lg:px-8">
+          <Link
+            href="/research"
+            className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary-text underline-offset-4 hover:underline"
+          >
+            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+            Back to Research
+          </Link>
 
-            <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
+          <header className="mt-6">
+            <p className="font-mono text-[11px] font-medium uppercase tracking-[0.1em] text-primary-text">
+              {area.catchPhrase ?? "Research Focus"}
+            </p>
+            <h1 className="mt-2.5 font-serif text-3xl font-medium tracking-[-0.02em] text-foreground sm:text-4xl lg:text-[2.75rem] lg:leading-[1.12] text-balance">
+              {area.title}
+            </h1>
+            <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
               {area.description}
             </p>
-            <div className="mt-6 flex flex-wrap gap-2">
+            <div className="mt-4 flex flex-wrap gap-2">
               {area.tags.map((tag) => (
-                <Badge key={tag} variant="secondary" className="text-xs">
+                <Badge key={tag} variant="secondary" className="font-mono text-[11px] font-medium">
                   {tag}
                 </Badge>
               ))}
             </div>
+          </header>
 
-            <Markdown
-              html={html}
-              className="mt-10 text-base leading-relaxed text-foreground/90 [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-semibold [&_h3]:mt-8 [&_h3]:text-xl [&_h3]:font-semibold [&_p]:mt-4 [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:pl-6 [&_a]:text-primary-text [&_a]:underline [&_img]:mt-6 [&_img]:rounded-xl [&_img]:border [&_img]:border-border"
-            />
-
-            {!html ? (
-              <div className="mt-10 rounded-xl border border-dashed border-border bg-card p-6 text-sm text-muted-foreground">
-                Detailed content will be added here soon.
-              </div>
-            ) : null}
-          </div>
-        </section>
+          <Markdown
+            html={html}
+            className="mt-8 border-t border-border pt-4 text-base leading-relaxed text-foreground/90 [&_h2]:mt-10 [&_h2]:font-serif [&_h2]:text-2xl [&_h2]:font-medium [&_h3]:mt-7 [&_h3]:text-lg [&_h3]:font-semibold [&_p]:mt-4 [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:pl-6 [&_li]:mt-1.5 [&_a]:text-primary-text [&_a]:underline [&_a]:underline-offset-4 [&_img]:mt-6 [&_img]:rounded-xl [&_img]:border [&_img]:border-border [&_p>em]:block [&_p>em]:text-center [&_p>em]:text-sm [&_p>em]:text-muted-foreground"
+          />
+        </article>
       </main>
-      <Footer content={content.footer.data} />
+      <Footer content={content.footer.data} compact />
     </div>
   )
 }

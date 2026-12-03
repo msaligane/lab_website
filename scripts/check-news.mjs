@@ -3,6 +3,7 @@ import fs from "node:fs/promises"
 import path from "node:path"
 import YAML from "yaml"
 import { marked } from "marked"
+
 const withoutImages = (html) => html.replace(/<img\b[^>]*>/gi, "")
 
 // Run after a production build: verify what visitors receive, not just filenames.
@@ -14,7 +15,13 @@ const home = await fs.readFile(path.join(output, "index.html"), "utf8")
 const sitemap = await fs.readFile(path.join(output, "sitemap.xml.body"), "utf8")
 const mappedBodies = new Set()
 const slugs = new Set()
-const escapeHtml = (value) => value.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("'", "&#x27;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
+const escapeHtml = (value) =>
+  value
+    .replaceAll("&", "&amp;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#x27;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
 
 for (const item of items) {
   assert.match(item.slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/)
@@ -30,7 +37,10 @@ for (const item of items) {
     : item.summary
   assert(raw.trim(), `Empty article: ${item.slug}`)
   const html = await fs.readFile(path.join(output, "news", `${item.slug}.html`), "utf8")
-  assert(withoutImages(html).includes(withoutImages(await marked.parse(raw)).trim()), `Body not rendered: ${item.slug}`)
+  assert(
+    withoutImages(html).includes(withoutImages(await marked.parse(raw)).trim()),
+    `Body not rendered: ${item.slug}`,
+  )
   for (const match of raw.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)) {
     assert(html.includes(escapeHtml(match[1])), `Missing article image: ${item.slug}/${match[1]}`)
   }
@@ -45,14 +55,17 @@ for (const item of items) {
   if (item.imagesDir) {
     const images = await fs.readdir(path.join(root, "public/images/news", item.imagesDir))
     for (const image of images.filter((name) => /\.(png|jpe?g|webp|gif)$/i.test(name))) {
-      // Only the current slide is mounted; the remaining sources travel in the
-      // page's serialized component data and load when the visitor selects them.
-      assert(html.includes(`/images/news/${item.imagesDir}/${image}`), `Missing gallery image: ${item.slug}/${image}`)
+      assert(
+        html.includes(`/images/news/${item.imagesDir}/${image}`),
+        `Missing gallery image: ${item.slug}/${image}`,
+      )
     }
   }
 }
 
-const markdownFiles = (await fs.readdir(path.join(root, "content/news"))).filter((name) => name.endsWith(".md"))
+const markdownFiles = (await fs.readdir(path.join(root, "content/news"))).filter((name) =>
+  name.endsWith(".md"),
+)
 for (const file of markdownFiles) {
   assert(mappedBodies.has(file), `Unmapped news article: ${file}`)
 }
@@ -60,8 +73,12 @@ const homeNews = home.match(/<section\b[^>]*id="in-the-news"[^>]*>([\s\S]*?)<\/s
 assert(homeNews, "Missing homepage news section")
 assert(homeNews.includes("Latest from the Lab"), "Missing homepage news heading")
 assert(homeNews.includes('href="/news"'), "Missing full news archive link")
-const homeNewsLinks = [...homeNews.matchAll(/href="(\/news\/[^"#?]+)"/g)].map(match => match[1])
-const latestNewsLinks = [...items].sort((a, b) => new Date(b.date) - new Date(a.date))
-  .slice(0, 8).map(item => `/news/${item.slug}`)
-assert.deepEqual(homeNewsLinks, latestNewsLinks, "Homepage must show the eight latest news items in order")
-console.log(`Verified ${items.length} news pages: ${mappedBodies.size} articles, ${items.filter((item) => !item.body).length} short announcements; bodies, links, galleries, homepage, sitemap, and no orphan articles.`)
+const homeNewsLinks = [...homeNews.matchAll(/href="(\/news\/[^"#?]+)"/g)].map((match) => match[1])
+const latestNewsLinks = [...items]
+  .sort((a, b) => new Date(b.date) - new Date(a.date))
+  .slice(0, 6)
+  .map((item) => `/news/${item.slug}`)
+assert.deepEqual(homeNewsLinks, latestNewsLinks, "Homepage must show the six latest news items in order")
+console.log(
+  `Verified ${items.length} news pages: ${mappedBodies.size} articles, ${items.filter((item) => !item.body).length} short announcements; bodies, links, galleries, homepage, sitemap, and no orphan articles.`,
+)

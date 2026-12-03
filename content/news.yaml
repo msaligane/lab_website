@@ -1,7 +1,7 @@
 eyebrow: "News & Talks"
 title: "News & Talks"
 description: >-
-  Research, awards, talks, and updates from the ReaLLMASIC Lab.
+  Research publications, awards, invited talks, and milestones from the ReaLLMASIC Lab at Brown University.
 items:
   - slug: "cryosieve-accepted-at-isscc-2027"
     title: "CryoSieve accepted at ISSCC 2027"
@@ -10,14 +10,14 @@ items:
     summary: >-
       Congratulations to Guanchen Tao and the Michigan–Brown team on CryoSieve’s acceptance to ISSCC 2027! CryoSieve processes quantum error-correction syndromes at cryogenic temperatures and reduces the energy needed to transmit data to room temperature by up to 17×.
     link:
-      label: "ISSCC 2027 advance program, paper 38.2"
+      label: "ISSCC 2027 advance program (Paper 38.2)"
       href: "https://submissions.mirasmart.com/ISSCC2027/PDF/ISSCC2027AdvanceProgram.pdf#page=82"
   - slug: "anhang-li-body-area-transceiver-accepted-at-tbiocas"
     title: "Anhang Li’s body-area transceiver paper accepted at IEEE TBioCAS"
     date: "Nov 18, 2026"
     category: "Publication"
     summary: >-
-      Congratulations to Anhang Li and his coauthors on the acceptance of their invited article in IEEE Transactions on Biomedical Circuits and Systems! The article extends their CICC 2026 paper on a low-power transceiver that sends data between wearable sensors through the body at 15 Mb/s.
+      Congratulations to Anhang Li and coauthors on the acceptance of their invited article in IEEE Transactions on Biomedical Circuits and Systems! The article extends their CICC 2026 paper on a low-power transceiver that sends data between wearable sensors through the body at 15 Mb/s.
     link:
       label: "Explore our human-body communication research"
       href: "/research/biomedical-sensing#human-body-communication"
@@ -26,15 +26,18 @@ items:
     date: "Nov 16, 2026"
     category: "Publication"
     summary: >-
-      Our collaboration with Prof. Gokul Ravi's group at the University of Michigan, "Automated Predecoder Construction for General qLDPC Codes to Reduce QCI Resource Costs," has been accepted at HPCA 2027. Congratulations to all coauthors!
+      Our collaboration with Prof. Gokul Ravi’s group at the University of Michigan, "Automated Predecoder Construction for General qLDPC Codes to Reduce QCI Resource Costs," has been accepted at HPCA 2027. Congratulations to all coauthors!
+    link:
+      label: "Explore our quantum & cryogenic circuits research"
+      href: "/research/quantum-and-cryogenic-circuits#qec-predecoding"
   - slug: "adamx-accepted-at-hpca-2027"
     title: "AdaMX accepted at HPCA 2027"
     date: "Nov 16, 2026"
     category: "Publication"
     summary: >-
-      Congratulations to my student Junyi Luo on his excellent work on AdaMX, accepted at HPCA 2027, and to all coauthors! AdaMX explores adaptive heterogeneity-aware microscaling for efficient low-bit LLM inference.
+      Congratulations to Junyi Luo and all coauthors on the acceptance of AdaMX at HPCA 2027! AdaMX introduces adaptive heterogeneity-aware microscaling for efficient low-bit LLM inference.
     link:
-      label: "Read the preprint"
+      label: "Read the preprint (arXiv)"
       href: "https://arxiv.org/abs/2608.03867"
   - slug: "shine-gerkariah-named-obama-chesky-voyager-scholar"
     body: "shine-gerkariah-named-obama-chesky-voyager-scholar.md"
@@ -53,7 +56,7 @@ items:
     date: "Oct 12, 2026"
     category: "Panel"
     summary: >-
-      Mehdi Saligane joined the IEEE Women in Engineering and Young Professionals panel, "AI in Engineering Design: Opportunities, Challenges, and the Road Ahead." The panel brought together researchers and engineers from academia, industry, and startups to discuss where AI can help chip designers, what it takes to trust AI tools in practice, and what skills the next generation of engineers will need.
+      Prof. Mehdi Saligane joined the IEEE Women in Engineering and Young Professionals panel, "AI in Engineering Design: Opportunities, Challenges, and the Road Ahead." Panelists from academia, industry, and startups discussed where AI helps chip designers, what builds trust in AI tools, and what skills the next generation of engineers will need.
     location: "IEEE BCICTS 2026, Boston, MA"
     link:
       label: "View the conference schedule"
@@ -63,7 +66,7 @@ items:
     date: "Oct 11, 2026"
     category: "Tutorial"
     summary: >-
-      Mehdi Saligane presented "Rethinking Chip Design in the Age of A.I." as part of the BCICTS short course on AI-driven circuit design. The tutorial focused on how AI can assist analog circuit design and how designers can incorporate these tools into their workflows.
+      Prof. Mehdi Saligane presented "Rethinking Chip Design in the Age of A.I." as part of the BCICTS short course on AI-driven circuit design, focusing on how AI can assist analog designers in practical workflows.
     location: "IEEE BCICTS 2026, Boston, MA"
     link:
       label: "View the short course program"
@@ -81,11 +84,11 @@ items:
       href: "https://web.uri.edu/ece/meet/kaushallya-kay-adhikari/"
   - slug: "mehdi-saligane-receives-2026-darpa-young-faculty-award"
     body: "mehdi-saligane-receives-2026-darpa-young-faculty-award.md"
-    title: "Honored to receive a 2026 DARPA Young Faculty Award!"
+    title: "Prof. Mehdi Saligane receives 2026 DARPA Young Faculty Award!"
     date: "Sep 23, 2026"
     category: "Award"
     summary: >-
-      Honored to receive a 2026 DARPA Young Faculty Award! Our project, "CMOS-Addressable DNA Random Access Memory," explores how silicon circuits can control the writing, retrieval, modification, and erasure of information stored in DNA.
+      Prof. Mehdi Saligane received a 2026 DARPA Young Faculty Award for our project, "CMOS-Addressable DNA Random Access Memory," which explores how silicon circuits can control the writing, retrieval, modification, and erasure of information stored in DNA.
     location: "Brown University"
     link:
       label: "Read the Brown Engineering announcement"
@@ -104,17 +107,17 @@ items:
     date: "Sep 9, 2026"
     category: "Conference"
     summary: >-
-      The SIMFONY paper was presented at ESSERC 2026 in Palma de Mallorca, Spain. The work describes a multiplexed single-inductor health monitoring node combining HBC, SIMO, PPG, and inference with 1.2 µW standby power.
+      Our SIMFONY paper was presented at ESSERC 2026 in Palma de Mallorca, Spain, demonstrating a multiplexed single-inductor health monitoring node combining HBC, SIMO, PPG, and inference with 1.2 µW standby power.
     location: "ESSERC 2026, Palma de Mallorca, Spain"
     link:
-      label: "Conference program"
+      label: "View the conference session"
       href: "https://epapers2.org/esserc2026/ESR/session_view.php?print=1&session_id=29"
-  - slug: "tutorial-on-ai-assisted-ams-design-at-mwscas-2026-thanks-to-prof-vishal-saxena-for-hosting-the-session"
+  - slug: "mwscas-2026-ai-assisted-ams-design-tutorial"
     title: "Exploring AI-assisted analog design at MWSCAS 2026"
     date: "Aug 11, 2026"
     category: "Conference"
     summary: >-
-      Prof. Mehdi Saligane gave a tutorial on AI-assisted analog and mixed-signal (AMS) design at MWSCAS 2026 in Cincinnati. Prof. Vishal Saxena hosted the session.
+      Prof. Mehdi Saligane gave a tutorial on AI-assisted analog and mixed-signal (AMS) design at MWSCAS 2026 in Cincinnati, hosted by Prof. Vishal Saxena.
     location: "MWSCAS 2026, Cincinnati, OH, USA"
   - slug: "ruichen-qi-presents-digest-at-tmrc-2026"
     body: "ruichen-qi-presents-digest-at-tmrc-2026.md"
@@ -126,7 +129,7 @@ items:
     location: "TMRC 2026, UC San Diego, CA, USA"
     imagesDir: "tmrc-2026-ruichen"
     link:
-      label: "Conference"
+      label: "TMRC 2026 conference website"
       href: "https://tmrc2026.ucsd.edu/"
   - slug: "chips-alliance-developer-spotlight-mehdi-saligane-on-rethinking-chip-design-in-the-ai-era"
     body: "chips-alliance-developer-spotlight-mehdi-saligane-on-rethinking-chip-design-in-the-ai-era.md"
@@ -134,10 +137,10 @@ items:
     date: "Aug 3, 2026"
     category: "Spotlight"
     summary: >-
-      CHIPS Alliance featured Prof. Mehdi Saligane and the lab’s work in its Developer Spotlight. The conversation covers AI-assisted chip design, open-source EDA, efficient AI hardware, analog automation, and reproducible design infrastructure.
+      CHIPS Alliance featured Prof. Mehdi Saligane and our lab’s work in its Developer Spotlight, covering AI-assisted chip design, open-source EDA, efficient AI hardware, analog automation, and reproducible design infrastructure.
     location: "CHIPS Alliance"
     link:
-      label: "Read the CHIPS Alliance spotlight"
+      label: "Read the CHIPS Alliance Developer Spotlight"
       href: "https://www.chipsalliance.org/news/mehdi-saligane-spotlight/"
   - slug: "guanchen-tao-presents-cryozip-at-dac-2026"
     body: "guanchen-tao-presents-cryozip-at-dac-2026.md"
@@ -145,34 +148,34 @@ items:
     date: "Jul 28, 2026"
     category: "Conference"
     summary: >-
-      Guanchen Tao presented CryoZip at the 63rd Design Automation Conference (DAC 2026) in Long Beach, California. The work focuses on efficient cryogenic compression of quantum error correction syndromes.
+      Guanchen Tao presented CryoZip at the 63rd Design Automation Conference (DAC 2026) in Long Beach, California, introducing efficient cryogenic compression for quantum error-correction syndromes.
     location: "DAC 2026, Long Beach, CA, USA"
     imagesDir: "dac-2026-cryozip"
     link:
-      label: "Paper (arXiv)"
+      label: "Read the CryoZip paper (arXiv)"
       href: "https://arxiv.org/abs/2606.30805"
-  - slug: "ieee-sscs-distinguished-lecture-at-kaist-rethinking-chip-design-in-the-age-of-ai-thanks-to-prof-wanyeong-jung-and-his-students-for-hosting-and-for-the-wonderful-discussions-on-ai-for-chip-design"
+  - slug: "kaist-ieee-sscs-distinguished-lecture-2026"
     body: "ieee-sscs-distinguished-lecture-at-kaist-rethinking-chip-design-in-the-age-of-ai.md"
     title: "Sharing our vision for AI-driven chip design at KAIST"
     date: "Jul 13, 2026"
     category: "Distinguished Lecture"
     summary: >-
-      Prof. Mehdi Saligane visited KAIST to give the IEEE SSCS Distinguished Lecture "Rethinking Chip Design in the Age of AI." The lecture covered Agentic-RL gLayout for analog layout generation and hardware-software co-design for efficient edge AI inference. Prof. Wanyeong Jung and his students hosted the visit.
+      Prof. Mehdi Saligane visited KAIST to deliver the IEEE SSCS Distinguished Lecture "Rethinking Chip Design in the Age of AI," covering Agentic-RL gLayout and hardware-software co-design for efficient edge AI inference. Prof. Wanyeong Jung and his students hosted the visit.
     location: "KAIST, Daejeon, South Korea"
     imagesDir: "kaist-dl-2026"
-  - slug: "congratulations-to-xinting-jiang-who-is-joining-google-research-as-a-student-researcher"
+  - slug: "xinting-jiang-google-research-summer-2026"
     title: "Congratulations to Xinting Jiang on joining Google Research!"
     date: "Jun 15, 2026"
     category: "Internship"
     summary: >-
-      Xinting Jiang joins Google Research as a Student Researcher for the summer.
+      Xinting Jiang joined Google Research as a Student Researcher for summer 2026.
     location: "Google"
-  - slug: "congratulations-to-mingxin-chu-who-has-landed-a-summer-internship-at-analog-devices-where-he-will-work-on-ai-for-analog-design"
+  - slug: "mingxin-chu-analog-devices-internship-2026"
     title: "Congratulations to Mingxin Chu on his Analog Devices internship!"
     date: "Jun 15, 2026"
     category: "Internship"
     summary: >-
-      Mingxin Chu joins Analog Devices (ADI) for a summer internship working on AI for analog design.
+      Mingxin Chu joined Analog Devices (ADI) for a summer 2026 internship working on AI for analog design.
     location: "Analog Devices (ADI)"
   - slug: "thanks-aws-for-the-360k-cloud-credit-supporting-the-build-on-trainium-research"
     title: "Thank you, AWS, for supporting our Build on Trainium research!"
@@ -181,40 +184,40 @@ items:
     summary: >-
       AWS provided $360K in cloud credits to support our Build on Trainium research project, "Onboarding and Optimizing Google Gemma on Trainium."
     location: "AWS Build on Trainium"
-  - slug: "check-out-our-work-at-iscas-2026-toward-generative-silicon-the-next-frontier-in-open-source-and-ai-driven-analog-design"
-    title: 'Toward Generative Silicon at ISCAS 2026'
+  - slug: "toward-generative-silicon-at-iscas-2026"
+    title: "Toward Generative Silicon at ISCAS 2026"
     date: "May 25, 2026"
     category: "Conference"
     summary: >-
-      The lab’s work, "Toward Generative Silicon: The Next Frontier in Open-Source and AI-Driven Analog Design," was featured at ISCAS 2026 in Shanghai.
+      Our work, "Toward Generative Silicon: The Next Frontier in Open-Source and AI-Driven Analog Design," was featured at ISCAS 2026 in Shanghai.
     location: "ISCAS 2026, Shanghai, China"
   - slug: "very-interactive-session-at-cea-leti"
-    title: "Mehdi Saligane gives invited talk at CEA LETI"
+    title: "Prof. Mehdi Saligane gives invited talk at CEA LETI"
     date: "May 23, 2026"
     category: "Invited Talk"
     summary: >-
-      Prof. Mehdi Saligane shared the lab’s research in an invited talk and discussion at CEA LETI in Grenoble, France.
+      Prof. Mehdi Saligane shared our lab’s research in an invited talk and interactive discussion at CEA LETI in Grenoble, France.
     location: "CEA LETI, Grenoble, France"
   - slug: "honored-to-speak-at-the-xiii-front-end-electronics-workshop-in-paris"
-    title: "Mehdi Saligane speaks at the XIII Front-End Electronics Workshop"
+    title: "Prof. Mehdi Saligane speaks at the XIII Front-End Electronics Workshop"
     date: "May 20, 2026"
     category: "Invited Talk"
     summary: >-
       Prof. Mehdi Saligane spoke about AI-driven chip design at the XIII Front-End Electronics Workshop in Paris.
     location: "Paris, France"
   - slug: "excited-to-give-a-webinar-at-apple"
-    title: "Mehdi Saligane invited to present AI-driven chip design at Apple"
+    title: "Prof. Mehdi Saligane invited to present AI-driven chip design at Apple"
     date: "May 15, 2026"
     category: "Invited Talk"
     summary: >-
-      Prof. Mehdi Saligane was invited to present the lab’s work on AI-driven chip design in a webinar at Apple, hosted by Bharan Giridhar.
+      Prof. Mehdi Saligane was invited to present our lab’s work on AI-driven chip design in a webinar at Apple, hosted by Bharan Giridhar.
     location: "Apple"
   - slug: "thrilled-to-give-a-webinar-at-analog-devices"
-    title: "Mehdi Saligane invited to present AI-driven chip design at Analog Devices"
+    title: "Prof. Mehdi Saligane invited to present AI-driven chip design at Analog Devices"
     date: "May 15, 2026"
     category: "Invited Talk"
     summary: >-
-      Prof. Mehdi Saligane was invited to present the lab’s work on AI-driven chip design in a webinar at Analog Devices (ADI), hosted by Ash Aldujaili.
+      Prof. Mehdi Saligane was invited to present our lab’s work on AI-driven chip design in a webinar at Analog Devices (ADI), hosted by Ash Aldujaili.
     location: "Analog Devices (ADI)"
   - slug: "sscs-pico-open-source-chipathon-2026-announced"
     body: "sscs-pico-open-source-chipathon-2026-announced.md"
@@ -222,55 +225,55 @@ items:
     date: "May 1, 2026"
     category: "Announcement"
     summary: >-
-      The IEEE Solid-State Circuits Society announced the 2026 SSCS "PICO" Open-Source Chipathon, with kickoff on May 1 and tapeout submissions scheduled for September 2026. Teams design open-source ICs on the GF180MCUD PDK across four tracks. Prof. Mehdi Saligane leads the AI/LLM-assisted Circuits track and serves on the Tooling and Reference Flow Committee.
+      The IEEE Solid-State Circuits Society announced the 2026 SSCS "PICO" Open-Source Chipathon, kicking off in May with tapeout submissions in September 2026. Teams design open-source ICs on the GF180MCUD PDK across four tracks. Prof. Mehdi Saligane leads the AI/LLM-assisted Circuits track and serves on the Tooling and Reference Flow Committee.
     location: "IEEE SSCS"
     link:
-      label: "Announcement"
+      label: "Chipathon announcement"
       href: "https://sscs.ieee.org/technical-committees/tc-ose/sscs-pico-design-contest/"
   - slug: "invited-talk-at-latch-up-2026"
     body: "invited-talk-at-latch-up-2026.md"
-    title: "Mehdi Saligane invited to speak at Latch-Up 2026"
+    title: "Prof. Mehdi Saligane invited to speak at Latch-Up 2026"
     date: "May 1, 2026"
     category: "Invited Talk"
     summary: >-
-      Prof. Mehdi Saligane was invited to speak at Latch-Up 2026, scheduled for May 1–3 at the University of Waterloo. The FOSSi Foundation conference brings the open-source silicon community together to discuss EDA tools, verification, fabrication access, and AI-assisted design.
+      Prof. Mehdi Saligane was invited to speak at Latch-Up 2026 (May 1–3 at the University of Waterloo), the FOSSi Foundation conference bringing the open-source silicon community together around EDA tools, verification, fabrication access, and AI-assisted design.
     location: "Pearl Sullivan Engineering Building, University of Waterloo"
     link:
       label: "Event page"
       href: "https://fossi-foundation.org/latch-up/2026"
   - slug: "ieee-sscs-distinguished-lecture-at-university-of-waterloo-rethinking-chip-design-in-the-age-of-ai"
     body: "ieee-sscs-distinguished-lecture-at-university-of-waterloo-rethinking-chip-design-in-the-age-of-ai.md"
-    title: "Mehdi Saligane invited to deliver IEEE SSCS Distinguished Lecture at Waterloo"
+    title: "Prof. Mehdi Saligane delivers IEEE SSCS Distinguished Lecture at Waterloo"
     date: "Apr 30, 2026"
     category: "Distinguished Lecture"
     summary: >-
-      The IEEE SSCS K-W Section and the University of Waterloo invited Prof. Mehdi Saligane to deliver "Rethinking Chip Design in the Age of AI" on April 30, 2026. The lecture, hosted by Prof. John Long, focuses on Agentic-RL gLayout and hardware-software co-design for efficient edge AI inference.
+      The IEEE SSCS K-W Section and the University of Waterloo hosted Prof. Mehdi Saligane for the distinguished lecture "Rethinking Chip Design in the Age of AI," hosted by Prof. John Long, covering Agentic-RL gLayout and hardware-software co-design for efficient edge AI inference.
     location: "University of Waterloo"
     link:
       label: "Event page"
       href: "https://uwaterloo.ca/electrical-computer-engineering/events/ieee-solid-state-circuits-society-k-w-section-and-uwaterloo-0"
-  - slug: "ieee-sscs-directions-series-workshop-think-and-impact-with-ics"
-    body: "ieee-sscs-directions-series-workshop-think-and-impact-with-ics.md"
-    title: "Mehdi Saligane co-chairs IEEE SSCS workshop on agentic AI and open EDA"
-    date: "Sep 22, 2025"
-    category: "Workshop"
-    summary: >-
-      Prof. Mehdi Saligane co-chaired the SSCS Directions Series workshop "Think & Impact with ICs: From Words to Circuits - Agentic AI, Foundation Models, and Open EDA" and presented the lab’s work on open, automated design flows for efficient AI-centric systems.
-    location: "IEEE SSCS Directions Series"
-    link:
-      label: "Event page"
-      href: "https://sscs.ieee.org/event/ieee-solid-state-circuits-directions-series-think-impact-with-ics-from-words-to-circuits-agentic-ai-foundation-models-and-open-eda-workshop/"
   - slug: "prof-mehdi-saligane-okada-laboratory-talk"
     body: "prof-mehdi-saligane-okada-laboratory-talk.md"
-    title: "Mehdi Saligane presents AI for Chips and Chips for AI at Okada Laboratory"
+    title: "Prof. Mehdi Saligane presents AI for Chips and Chips for AI at Okada Laboratory"
     date: "Dec 16, 2025"
     category: "Talk"
     summary: >-
-      Prof. Mehdi Saligane visited Okada Laboratory to present "AI for Chips & Chips for AI." The discussion explored how open-source EDA and hardware-software co-design can shorten tapeout cycles and support efficient AI accelerators.
+      Prof. Mehdi Saligane visited Okada Laboratory to present "AI for Chips & Chips for AI," exploring how open-source EDA and hardware-software co-design shorten tapeout cycles and enable efficient AI accelerators.
     location: "Okada Laboratory, Institute of Science Tokyo"
     link:
       label: "Event page"
       href: "https://www.ssc.p.isct.ac.jp/en/news/2025-12-16-05-48-51/"
+  - slug: "ieee-sscs-directions-series-workshop-think-and-impact-with-ics"
+    body: "ieee-sscs-directions-series-workshop-think-and-impact-with-ics.md"
+    title: "Prof. Mehdi Saligane co-chairs IEEE SSCS workshop on agentic AI and open EDA"
+    date: "Sep 22, 2025"
+    category: "Workshop"
+    summary: >-
+      Prof. Mehdi Saligane co-chaired the SSCS Directions Series workshop "Think & Impact with ICs: From Words to Circuits - Agentic AI, Foundation Models, and Open EDA" and presented our lab’s work on open, automated design flows for efficient AI-centric systems.
+    location: "IEEE SSCS Directions Series"
+    link:
+      label: "Event page"
+      href: "https://sscs.ieee.org/event/ieee-solid-state-circuits-directions-series-think-impact-with-ics-from-words-to-circuits-agentic-ai-foundation-models-and-open-eda-workshop/"
   - slug: "ai-for-chips-and-chips-for-ai-talk-at-kaust-future-of-semiconductors-forum"
     body: "ai-for-chips-and-chips-for-ai-cemse-graduate-seminar.md"
     title: "AI for Chips and Chips for AI Talk at KAUST Future of Semiconductors Forum"
@@ -285,11 +288,11 @@ items:
       href: "https://cemse.kaust.edu.sa/events/by-type/graduate-seminar/2025/05/04/ai-chips-and-chips-ai"
   - slug: "seminar-by-dr-mehdi-saligane-integrated-systems-engineering-laboratory"
     body: "seminar-by-dr-mehdi-saligane-integrated-systems-engineering-laboratory.md"
-    title: "Mehdi Saligane gives seminar on open design at Kyoto University"
+    title: "Prof. Mehdi Saligane gives seminar on open design at Kyoto University"
     date: "Jan 6, 2025"
     category: "Seminar"
     summary: >-
-      Prof. Mehdi Saligane visited the Integrated Systems Engineering Laboratory at Kyoto University on December 27, 2024, to give a seminar titled "What is Possible with Open Design." The discussion focused on open-source design flows for practical chip development.
+      Prof. Mehdi Saligane visited the Integrated Systems Engineering Laboratory at Kyoto University on December 27, 2024, to give a seminar titled "What is Possible with Open Design," focusing on open-source design flows for practical chip development.
     location: "Kyoto University, Integrated Systems Engineering Laboratory"
     link:
       label: "Event page"

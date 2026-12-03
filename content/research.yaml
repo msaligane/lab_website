@@ -2,17 +2,29 @@ eyebrow: "Research Areas"
 title: "Research"
 projects:
   - title: "gLayout"
-    description: "Open-source tools for analog chip layout."
+    area: "AI for Circuits"
+    description: "Open-source, agentic tools for automated analog chip layout."
     href: "/research/ai-powered-eda-and-circuit-exploration#glayout"
-  - title: "EdgeLLM"
-    description: "Efficient hardware for on-device language models."
+  - title: "EdgeLLM & AdaMX"
+    area: "Circuits for AI"
+    description: "Efficient 16 nm hardware and adaptive microscaling for on-device LLMs."
     href: "/research/edge-ai-llm-systems-co-design#edgellm"
   - title: "SIMFONY"
-    description: "One chip for wearable sensing and inference."
+    area: "Signals for Health"
+    description: "Single-inductor chip combining wearable sensing, HBC, power, and inference."
     href: "/research/biomedical-sensing#simfony"
-  - title: "CryoSieve"
-    description: "A cryogenic chip for processing quantum errors."
+  - title: "CryoSieve & CryoZip"
+    area: "Cryo-Ready"
+    description: "Cryogenic CMOS co-processors for quantum error-correction syndromes."
     href: "/research/quantum-and-cryogenic-circuits#cryosieve"
+  - title: "DNA Random Access Memory"
+    area: "CMOS for Life Science"
+    description: "DARPA YFA project pairing silicon addressability with molecular DNA storage."
+    href: "/research/molecular-synthesis-sensing-and-sequencing#dna-ram"
+  - title: "Open Se Cura"
+    area: "Trust by Design"
+    description: "Auditable open-source 16 nm hardware root-of-trust and probe detection."
+    href: "/research/hardware-security#open-se-cura"
 areas:
   - icon: "Cpu"
     title: "Edge AI/LLM Systems Co-Design"
@@ -45,5 +57,5 @@ areas:
     description: "Root-of-trust, probing detection, and secure hardware design for trustworthy systems."
     tags: ["RoT", "Probing", "Secure Boot", "PUF"]
 description: >
-  Our research spans multiple domains within electrical and computer engineering, with a focus
-  on practical applications and real-world impact.
+  Our research spans open-source EDA, edge AI hardware, biomedical and molecular CMOS interfaces,
+  cryogenic quantum co-processing, and trustworthy silicon.

@@ -3,7 +3,7 @@ import { Footer } from "@/components/footer"
 import { Header } from "@/components/header"
 import { TeamSection } from "@/components/team-section"
 import { getPageContent } from "@/lib/content"
-import { siteUrl } from "@/app/layout"
+import { siteUrl } from "@/lib/metadata"
 
 export const metadata = pageMetadata({
   title: "Team",
