@@ -1660,5 +1660,113 @@
         "bytes": 427340
       }
     ]
+  },
+  "/images/publications/pinball.png": {
+    "width": 1422,
+    "height": 924,
+    "originalBytes": 117109,
+    "variants": [
+      {
+        "src": "/optimized/publications/pinball.png-192.webp",
+        "width": 192,
+        "bytes": 17452
+      },
+      {
+        "src": "/optimized/publications/pinball.png-480.webp",
+        "width": 480,
+        "bytes": 56144
+      },
+      {
+        "src": "/optimized/publications/pinball.png-960.webp",
+        "width": 960,
+        "bytes": 116466
+      },
+      {
+        "src": "/optimized/publications/pinball.png-1422.webp",
+        "width": 1422,
+        "bytes": 46098
+      }
+    ]
+  },
+  "/images/publications/arqade.png": {
+    "width": 1439,
+    "height": 1137,
+    "originalBytes": 106185,
+    "variants": [
+      {
+        "src": "/optimized/publications/arqade.png-192.webp",
+        "width": 192,
+        "bytes": 20916
+      },
+      {
+        "src": "/optimized/publications/arqade.png-480.webp",
+        "width": 480,
+        "bytes": 54150
+      },
+      {
+        "src": "/optimized/publications/arqade.png-960.webp",
+        "width": 960,
+        "bytes": 106208
+      },
+      {
+        "src": "/optimized/publications/arqade.png-1439.webp",
+        "width": 1439,
+        "bytes": 34930
+      }
+    ]
+  },
+  "/images/publications/n2s.png": {
+    "width": 1408,
+    "height": 720,
+    "originalBytes": 117193,
+    "variants": [
+      {
+        "src": "/optimized/publications/n2s.png-192.webp",
+        "width": 192,
+        "bytes": 7036
+      },
+      {
+        "src": "/optimized/publications/n2s.png-480.webp",
+        "width": 480,
+        "bytes": 21968
+      },
+      {
+        "src": "/optimized/publications/n2s.png-960.webp",
+        "width": 960,
+        "bytes": 50592
+      },
+      {
+        "src": "/optimized/publications/n2s.png-1408.webp",
+        "width": 1408,
+        "bytes": 32884
+      }
+    ]
+  },
+  "/images/publications/flare.png": {
+    "width": 1456,
+    "height": 709,
+    "originalBytes": 68573,
+    "variants": [
+      {
+        "src": "/optimized/publications/flare.png-192.webp",
+        "width": 192,
+        "bytes": 4370
+      },
+      {
+        "src": "/optimized/publications/flare.png-480.webp",
+        "width": 480,
+        "bytes": 13824
+      },
+      {
+        "src": "/optimized/publications/flare.png-960.webp",
+        "width": 960,
+        "bytes": 31906
+      },
+      {
+        "src": "/optimized/publications/flare.png-1456.webp",
+        "width": 1456,
+        "bytes": 22232
+      }
+    ]
   }
 }

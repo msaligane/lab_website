@@ -8,6 +8,7 @@ items:
     year: "2027"
     type: "Conference"
     url: "https://arxiv.org/abs/2608.03867"
+    thumbnail: "/images/research/circuit4ai/adamx_formats.png"
     summary: "AdaMX, an adaptive microscaling format and accelerator that selects the precision-recovery scheme per block and the representation per operand to enable efficient low-bit LLM inference."
     links:
       - label: "Paper (arXiv)"
@@ -17,6 +18,7 @@ items:
     venue: "IEEE International Symposium on High-Performance Computer Architecture (HPCA), accepted"
     year: "2027"
     type: "Conference"
+    thumbnail: "/images/publications/arqade.png"
     summary: "A collaboration with Prof. Gokul Ravi's group at the University of Michigan on automated construction of predecoders for general quantum low-density parity-check codes to reduce quantum-classical interface resource costs."
   - title: "CircuitsDNA: Discovering Unconventional Multi-Accuracy Arithmetic Circuits via Evolutionary Synthesis"
     authors: "R. Qi*, J. Luo*, X. Jiang, Q. Cheng, G. Kielian, B. Laurie, D. Sylvester, M. Saligane"
@@ -24,6 +26,7 @@ items:
     year: "2027"
     type: "Conference"
     url: "https://arxiv.org/abs/2609.01735"
+    thumbnail: "/images/research/ai4circuit/circuitsdna_framework.png"
     summary: "CircuitsDNA, an evolutionary framework that automatically discovers accuracy-configurable arithmetic circuits supporting multiple accuracy modes within a single circuit."
     links:
       - label: "Paper (arXiv)"
@@ -35,6 +38,7 @@ items:
     venue: "IEEE Transactions on Biomedical Circuits and Systems (TBioCAS), accepted"
     year: "2026"
     type: "Journal"
+    thumbnail: "/images/research/biosensor/hbc_chip.png"
     summary: "An invited extension of the CICC 2026 paper on a 15 Mb/s body-coupled transceiver in 16 nm FinFET. The journal article analyzes pulse-position encoding trade-offs and characterizes the convergence of resonance calibration."
     links:
       - label: "Research overview"
@@ -44,6 +48,7 @@ items:
     venue: "52nd IEEE European Solid-State Electronics Research Conference (ESSERC)"
     year: "2026"
     type: "Conference"
+    thumbnail: "/images/research/biosensor/simfony_chip.png"
     summary: "A health-monitoring node integrating human-body communication, single-inductor multiple-output power delivery, photoplethysmography, and inference, with 1.2 µW standby power."
     links:
       - label: "Conference program"
@@ -56,6 +61,7 @@ items:
     year: "2026"
     type: "Conference"
     url: "/images/publications/papers/TMRC-2026-N2S.pdf"
+    thumbnail: "/images/publications/n2s.png"
     summary: "An end-to-end AI-driven Neurons-to-Silicon (N2S) co-design framework that unifies task-level modeling, circuit synthesis, and physical-layout generation for CMOS and emerging magnetic devices in neuromorphic hardware."
     links:
       - label: "Paper"
@@ -103,6 +109,7 @@ items:
     year: "2026"
     type: "Conference"
     url: "https://arxiv.org/abs/2512.09807"
+    thumbnail: "/images/publications/pinball.png"
     summary: "A cryogenic-CMOS predecoder designed for realistic circuit-level noise that reduces the bandwidth and energy required for quantum error correction."
     links:
       - label: "Paper"
@@ -113,6 +120,7 @@ items:
     year: "2026"
     type: "Conference"
     url: "https://ieeexplore.ieee.org/document/11539302"
+    thumbnail: "/images/publications/flare.png"
     summary: "FLARE is a novel approach to efficiently finetune ReLU activation functions in long-context LLM inference using FIRE (Fast ReLU Inference with Efficient Resizing)."
     links:
       - label: "Paper"
