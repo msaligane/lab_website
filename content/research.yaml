@@ -45,7 +45,6 @@ projects:
     featured: true
     description: "A cryogenic chip for processing quantum errors."
     href: "/research/quantum-and-cryogenic-circuits#cryosieve"
-    image: "/images/gds/cryosieve.png"
   - title: "CryoZip"
     description: "Compressing quantum error correction data at cryogenic temperatures."
     href: "/research/quantum-and-cryogenic-circuits#cryozip"
