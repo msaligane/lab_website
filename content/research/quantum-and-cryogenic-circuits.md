@@ -1,4 +1,7 @@
+<a id="cryozip"></a>
 ## Cryo-CMOS Classical Co-Processing for Scalable Fault-Tolerant Quantum Computing [[1]](#ref-1)
+
+CryoZip compresses QEC syndromes at 4 K, together with a lightweight predecoder, to cut the data sent to room temperature.
 
 ### Background
 

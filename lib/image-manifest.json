@@ -1633,5 +1633,32 @@
         "bytes": 312148
       }
     ]
+  },
+  "/images/research/biosensor/lig_chip_sensors.png": {
+    "width": 1084,
+    "height": 398,
+    "originalBytes": 864882,
+    "variants": [
+      {
+        "src": "/optimized/research/biosensor/lig_chip_sensors.png-192.webp",
+        "width": 192,
+        "bytes": 19868
+      },
+      {
+        "src": "/optimized/research/biosensor/lig_chip_sensors.png-480.webp",
+        "width": 480,
+        "bytes": 103716
+      },
+      {
+        "src": "/optimized/research/biosensor/lig_chip_sensors.png-960.webp",
+        "width": 960,
+        "bytes": 357628
+      },
+      {
+        "src": "/optimized/research/biosensor/lig_chip_sensors.png-1084.webp",
+        "width": 1084,
+        "bytes": 427340
+      }
+    ]
   }
 }

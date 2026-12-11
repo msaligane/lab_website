@@ -10,6 +10,7 @@
 gLayout is a Python-based, programmatic analog layout framework that enables highly parameterized physical design generation with integrated design rule validation. By abstracting process design kits (PDKs) into portable, rule-aware primitives, gLayout supports scalable and technology-agnostic layout synthesis.
 The framework establishes a foundation for agentic analog layout automation. In our prior work, we demonstrated reinforcement-learning–driven operational amplifier synthesis, where thousands of DRC-clean, performance-optimized layout instances were automatically generated in a single training run. These results illustrate a viable path toward closed-loop, learning-based analog physical design.
 
+<a id="openfasoc"></a>
 ## OpenFASoC: An Open-Source Framework for Fully Automated Mixed-Signal SoC Generation
 
 <img
