@@ -93,7 +93,7 @@ export function Header({ content }: HeaderProps) {
               </Link>
             )
           })}
-          <span aria-hidden="true" className="mx-2 h-5 w-px bg-border" />
+          <span aria-hidden="true" className="ml-2 mr-2.5 h-5 w-px bg-border" />
           <Button
             variant="ghost"
             size="icon"

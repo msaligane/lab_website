@@ -43,9 +43,9 @@ export function NavigationDropdown({
         href={link.href}
         aria-current={pathname === link.href ? "page" : undefined}
         className={cn(
-          "relative rounded-md py-2 pl-3 pr-1 text-sm font-medium transition-colors",
+          "relative rounded-md py-2 pl-3 pr-0.5 text-sm font-medium transition-colors",
           active
-            ? "text-foreground after:absolute after:left-3 after:right-1 after:-bottom-[13px] after:h-0.5 after:rounded-full after:bg-primary"
+            ? "text-foreground after:absolute after:left-3 after:right-0.5 after:-bottom-[13px] after:h-0.5 after:rounded-full after:bg-primary"
             : "text-muted-foreground hover:text-foreground",
         )}
       >
@@ -53,8 +53,8 @@ export function NavigationDropdown({
       </Link>
       <button ref={trigger} type="button" aria-label={`${link.name} topics`} aria-expanded={open} aria-controls={id}
         onClick={() => setOpen(value => !value)}
-        className="mr-1 flex h-8 w-7 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground">
-        <ChevronDown aria-hidden="true" className={`h-4 w-4 transition-transform ${open ? "rotate-180" : ""}`} />
+        className="mr-2 flex h-8 w-5 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground">
+        <ChevronDown aria-hidden="true" className={`h-3.5 w-3.5 transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
       <div id={id} hidden={!open} className="absolute left-0 top-full z-50 min-w-[20rem] pt-3">
         <div className="overflow-hidden rounded-xl border border-border bg-popover p-1.5 shadow-xl shadow-black/5">
