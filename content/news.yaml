@@ -3,6 +3,16 @@ title: "News & Talks"
 description: >-
   Research, awards, talks, and updates from the ReaLLMASIC Lab.
 items:
+  - slug: "inaugural-engineering-public-health-research-award"
+    title: "Mehdi Saligane and Rosa Baier receive an inaugural Engineering–Public Health research award"
+    date: "Dec 15, 2026"
+    category: "Award"
+    summary: >-
+      Prof. Mehdi Saligane and Prof. Rosa Baier of the School of Public Health received one of the first pilot research awards from Brown's School of Engineering and School of Public Health. Their one-year project, "From Clinical Priorities to Intelligent Sensing in Nursing Homes," uses the clinical priorities of nursing home providers to guide the design of low-power sensing systems.
+    location: "Brown University"
+    link:
+      label: "Read the Brown Engineering announcement"
+      href: "https://engineering.brown.edu/news/2026-12-15/sph-soe-inaugural-research-awards"
   - slug: "cryosieve-accepted-at-isscc-2027"
     title: "CryoSieve accepted at ISSCC 2027"
     date: "Dec 1, 2026"
