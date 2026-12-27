@@ -13,13 +13,13 @@ const sourceSerif = Source_Serif_4({ subsets: ["latin"], variable: "--font-sourc
 export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.saliganelab.com'
 
 const siteDescription =
-  'At the ReaLLMASIC Lab at Brown University, we advance open-source and AI-driven chip design — agentic analog layout (GLayout), efficient AI accelerators, and open EDA flows (OpenROAD, OpenFASOC).'
+  'At Prof. Mehdi Saligane’s ReaLLMASIC Lab at Brown University, we advance open-source and AI-driven chip design — agentic analog layout (GLayout), efficient AI accelerators, and open EDA flows (OpenROAD, OpenFASOC).'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'ReaLLMASIC Lab — Prof. Mehdi Saligane (Brown University)',
-    template: '%s · ReaLLMASIC Lab — Prof. Mehdi Saligane',
+    default: 'ReaLLMASIC Lab',
+    template: '%s · ReaLLMASIC Lab',
   },
   description: siteDescription,
   applicationName: 'ReaLLMASIC Lab',
@@ -48,13 +48,13 @@ export const metadata: Metadata = {
     type: 'website',
     url: siteUrl,
     siteName: 'ReaLLMASIC Lab',
-    title: 'ReaLLMASIC Lab — Prof. Mehdi Saligane (Brown University)',
+    title: 'ReaLLMASIC Lab',
     description: siteDescription,
     images: ['/reallmasic_icon.png'],
   },
   twitter: {
     card: 'summary',
-    title: 'ReaLLMASIC Lab — Prof. Mehdi Saligane (Brown University)',
+    title: 'ReaLLMASIC Lab',
     description: siteDescription,
     images: ['/reallmasic_icon.png'],
   },
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
     google: 'ld-nRURMtvsKIvSY_efSS35sQLgs9Dh5Iklp77vPaPE',
   },
   icons: {
-    icon: '/reallmasic_icon.png',
+    icon: '/favicon.png',
     apple: '/reallmasic_icon.png',
   },
 }

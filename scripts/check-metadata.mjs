@@ -30,7 +30,7 @@ for (const file of await walk(root)) {
   assert.equal(metas.get("og:description"), metas.get("description"))
   assert.equal(metas.get("twitter:image"), metas.get("og:image"))
   const title = html.match(/<title>(.*?)<\/title>/)[1]
-  const suffix = " · ReaLLMASIC Lab — Prof. Mehdi Saligane"
+  const suffix = " · ReaLLMASIC Lab"
   assert.equal(title, metas.get("og:title") + (route === "/" ? "" : suffix), `${route}: title suffix exactly once`)
   const image = new URL(metas.get("og:image"))
   assert.equal(image.origin, new URL(canonical).origin)
